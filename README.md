@@ -9,3 +9,20 @@
 
 ## Terra 2.0
 Новый интерфейс, фотореалистичные иллюстрации мест (сгенерированы ИИ, не фотографии), игра с 8 вопросами, режимы «Угадай место» и «Угадай страну», подсказки и локальный рекорд. Спутниковая карта NASA по-прежнему используется для глобуса и переключаемого спутникового вида. Карточки иллюстраций и фон хранятся локально в atlas.webp.
+
+## Terra 2.1 — HD-фотографии
+Вместо атласа иллюстраций используются отдельные реальные фотографии Wikimedia Commons и композиция NASA Blue Marble 2002. Изображения уменьшены до 1536–2000 пикселей по ширине и закодированы в WebP; CSS обрезает их в карточках. В описании места доступно открытие полного HD-файла.
+
+### Авторы и лицензии
+- Сарыарка — Saken Dildakhmet (Dildakhmet), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Sunset_in_Korgalzhyn_Nature_Reserve.jpg).
+- Петра — Davidchocron, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Petra,_Jordan_-The_Treasury.JPG).
+- Каппадокия — Alejandro Mantecon Guillén, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Hot_air_balloons_over_Goreme.jpg).
+- Тингведлир — Gerd Eichmann, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Thingvellir-60-Loegberg-2018-gje.jpg).
+- Стамбул — CyberDiscovery, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Ayasofya_in_sunset.jpg).
+- Мачу-Пикчу — Pierre André Leclercq, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Haunya_Picchu_(Machu_Picchu)_P%C3%A9rou_(2).jpg).
+- Йеллоустон — David L. Sifry, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Yellowstone_Grand_Prismatic.jpg).
+- Игуасу — Mariordo (Mario Roberto Durán Ortiz), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Iguazu_Falls_Panorama_2009.jpg).
+- Большой Барьерный риф — LBM1948, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:La_Gran_Barrera_2.jpg).
+- Халонг — lumoplank, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg).
+- Намиб — Josep M. Gracia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:SOS_-_Dead_Vlei_clay_pan_and_dunes,_Sossusvlei,_Namibia,_2007.jpg).
+- Земля (Blue Marble 2002) — NASA / Reto Stöckli, Robert Simmon, [Public domain (US)](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA), [оригинал](https://commons.wikimedia.org/wiki/File:Earth_Western_Hemisphere_2002.png).
