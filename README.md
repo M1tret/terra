@@ -26,3 +26,6 @@
 - Халонг — lumoplank, [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/), [оригинал](https://commons.wikimedia.org/wiki/File:Ha_Long_Bay_-_Halong1419.jpg).
 - Намиб — Josep M. Gracia, [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/), [оригинал](https://commons.wikimedia.org/wiki/File:SOS_-_Dead_Vlei_clay_pan_and_dunes,_Sossusvlei,_Namibia,_2007.jpg).
 - Земля (Blue Marble 2002) — NASA / Reto Stöckli, Robert Simmon, [Public domain (US)](https://commons.wikimedia.org/wiki/Template:PD-USGov-NASA), [оригинал](https://commons.wikimedia.org/wiki/File:Earth_Western_Hemisphere_2002.png).
+
+## Terra 2.2 — адаптивная атмосфера и автоматическая оптимизация
+Палитры фотографий рассчитаны заранее и применяются к фону сайта, карточке выбранного места, окну описания и панели игры. Светлые акценты подобраны для читаемости на тёмном фоне. Переключатель экономии удалён: теперь интенсивность стеклянных эффектов и разрешение глобуса зависят от устройства, освещение статичное, отрисовка глобуса выполняется по запросу и приостанавливается вне видимой области, в скрытой вкладке и при открытом диалоге. Карточки загружают адаптивные 960-пиксельные копии тех же фотографий (лицензии перечислены выше), полные HD-фото сохранены. Фотографии кэшируются при просмотре; для офлайн-доступа ко всем фото их необходимо предварительно загрузить.
